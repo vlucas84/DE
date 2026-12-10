@@ -9,8 +9,7 @@ output/
 pgdata/
 logs/
 *.log
-data/*
-!data/.gitkeep
+data/
 
 python_practice/rooms.json
 python_practice/students.json
