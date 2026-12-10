@@ -1,5 +1,0 @@
-__pycache__/
-logs/
-data/*
-!data/.gitkeep
-.env
