@@ -1,0 +1,15 @@
+.env
+
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+output/
+
+pgdata/
+logs/
+*.log
+data/
+
+python_practice/rooms.json
+python_practice/students.json
