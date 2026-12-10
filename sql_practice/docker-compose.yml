@@ -1,0 +1,20 @@
+services:
+  # PostgreSQL 18 service with pgvector extension preinstalled
+  db:
+    image: pgvector/pgvector:pg18
+    container_name: de_sql_practice_pg
+    env_file:
+      - .env
+    ports:
+      - "${POSTGRES_PORT}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+# Persistent volume for PostgreSQL 18+ data layout
+volumes:
+  pgdata:
