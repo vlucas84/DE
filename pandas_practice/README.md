@@ -6,7 +6,7 @@ Exploratory data analysis of the 1994 Census dataset (`adult.data.csv`) using `p
 
 ```text
 pandas_practice/
-├── data/
+├── dataset/
 │   └── adult.data.csv          # Source Adult Census dataset
 ├── assignment_pandas.ipynb     # Analysis notebook with tasks 1–14
 └── README.md                   # Project overview and key findings
